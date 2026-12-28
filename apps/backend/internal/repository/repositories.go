@@ -1,6 +1,6 @@
 package repository
 
-import "github.com/sriniously/go-boilerplate/internal/server"
+import "github.com/velugotiashokkumar/go-boilerplate/internal/server"
 
 type Repositories struct{}
 

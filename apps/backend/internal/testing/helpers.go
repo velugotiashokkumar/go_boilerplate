@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/rs/zerolog"
-	"github.com/sriniously/go-boilerplate/internal/server"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/server"
 	"github.com/stretchr/testify/require"
 )
 

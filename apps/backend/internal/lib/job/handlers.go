@@ -7,8 +7,8 @@ import (
 
 	"github.com/hibiken/asynq"
 	"github.com/rs/zerolog"
-	"github.com/sriniously/go-boilerplate/internal/config"
-	"github.com/sriniously/go-boilerplate/internal/lib/email"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/config"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/lib/email"
 )
 
 var emailClient *email.Client

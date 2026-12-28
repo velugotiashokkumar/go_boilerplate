@@ -8,14 +8,14 @@ import (
 	"os/signal"
 	"time"
 
-	"github.com/sriniously/go-boilerplate/internal/config"
-	"github.com/sriniously/go-boilerplate/internal/database"
-	"github.com/sriniously/go-boilerplate/internal/handler"
-	"github.com/sriniously/go-boilerplate/internal/logger"
-	"github.com/sriniously/go-boilerplate/internal/repository"
-	"github.com/sriniously/go-boilerplate/internal/router"
-	"github.com/sriniously/go-boilerplate/internal/server"
-	"github.com/sriniously/go-boilerplate/internal/service"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/config"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/database"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/handler"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/logger"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/repository"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/router"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/server"
+	"github.com/velugotiashokkumar/go-boilerplate/internal/service"
 )
 
 const DefaultContextTimeout = 30
